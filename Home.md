@@ -1,6 +1,6 @@
-**Benefits of Serialization:**
+**Serialization:**
+- Convert request json body into Objects based Pojo
 - The Pojo let's the request json body with strict datatype
-- Convert json into Objects based Pojo
 
 **DeSerialization:**
 - The Pojo let's the response json body with strict datatype
